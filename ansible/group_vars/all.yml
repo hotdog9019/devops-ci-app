@@ -1,0 +1,5 @@
+app_image: "ghcr.io/hotdog9019/devops-ci-app"
+app_tag: "97bbe3f4e2549011576989eb61b0a4f66214f637"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
